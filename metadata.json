@@ -1,0 +1,11 @@
+{
+  "name": "Karmaverde",
+  "description": "Eco-recycling papercraft web platform for schools with interactive green point map, QR scanner, rewards shop, and creator management.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
